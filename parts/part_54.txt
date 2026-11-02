@@ -1,3 +1,6 @@
+cloudflare.com
+teams.cloudflare.com
+srvcs.tumblr.com
 tumblr.com
 base.app
 cbhq.net
@@ -51,6 +54,3 @@ buhlergroup.cn
 buhlergroup.io
 buhlertest.ch
 ticketing.cm.com
-appmiral.com
-cm.com
-cmtelecom.com

@@ -1,3 +1,5 @@
+ro.co
+ropharmacy.com
 windstream.com
 windstream.net
 *broadviewnet.com
@@ -52,5 +54,3 @@ onenumber.vodafone.com
 securenet.vodafone.com
 securenet.vodafone.de
 securenet.vodafone.es
-securenet.vodafone.ie
-securenet.vodafone.it

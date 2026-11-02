@@ -1,3 +1,6 @@
+global-liquidity.gs.com
+goldman.com
+goldmanpfm.com
 goldmansachs.com
 gs-mosaic.gs.com
 gs-mosaic.qa.gs.com
@@ -51,6 +54,3 @@ spotify.net
 tospotify.com
 withspotify.com
 ra.roblox.com
-rbx.com
-roblox.com
-cp.dyson.com

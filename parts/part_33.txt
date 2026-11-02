@@ -1,3 +1,5 @@
+securenet.vodafone.ie
+securenet.vodafone.it
 unitymedia.de
 upc.cz
 upc.hu
@@ -52,5 +54,3 @@ itesco.sk
 ourtesco.com
 tesco-europe.com
 tesco.com
-tesco.hu
-tesco.ie

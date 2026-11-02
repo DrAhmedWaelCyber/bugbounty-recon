@@ -1,3 +1,6 @@
+aig.ie
+finra.org
+apigateway.co
 vendasta-internal.com
 yesware.com
 mendix.com
@@ -51,6 +54,3 @@ www.amazon.*
 *sangabrielvalleyhealtheconnect.net
 *appofchoice.huntingtonhospital.com
 *apps.huntingtonhospital.com
-*cedars-sinai.edu
-*cedars-sinai.org
-*csmc.edu

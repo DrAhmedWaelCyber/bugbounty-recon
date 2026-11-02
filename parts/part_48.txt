@@ -1,3 +1,6 @@
+mercadolibre.com
+mercadolibre.com.ar
+mercadolibre.com.co
 mercadolibre.com.mx
 mercadolibre.com.pe
 mercadolibre.com.uy
@@ -51,6 +54,3 @@ wlo.link
 apigatewayc.marriott.com
 apigwc.marriott.com
 artifactory.marriott.com
-dcfgateway.marriott.com
-gateway.marriott.com
-mgs.marriott.com

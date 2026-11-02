@@ -1,8 +1,10 @@
-api.konghq.com
 experience.hyland.com
 app.hyland.eu
+dollar.com
 hertz.com
-*hertz.io
+hertz.io
+oromobility.com
+thrifty.com
 airaffairs.com.au
 naimuri.com
 qinetiq.ca
@@ -52,5 +54,3 @@ api*.hubspot.com
 app*.hubspot.com
 1688.com
 9apps.com
-alibaba-inc.com
-alibaba.com

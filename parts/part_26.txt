@@ -1,3 +1,5 @@
+granitopagamentos.com.br
+granitopdv.com.br
 granitosistemas.com.br
 inter.co
 interpag.co
@@ -52,5 +54,3 @@ aeromexico.com
 amlab7.com
 www.aeromexico.com*
 vectra-svc.ai
-vectra.ai
-bybit.com

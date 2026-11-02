@@ -1,3 +1,5 @@
+klinc.com
+poweredbycovermore.com
 rcis.com
 sabadellproteccion.com
 travelguard.com
@@ -12,6 +14,7 @@ zurich.com
 zurich.com.ar
 zurich.com.au
 zurich.com.br
+zurich.com.cn
 zurich.com.hk
 zurich.com.my
 zurich.com.sg
@@ -51,6 +54,3 @@ multiplusfidelidade.com.br
 mundolatamtravel.com
 ndcbylatamairlines.com
 pontosmultiplus.com
-pontosmultiplus.com.br
-tam.com.br
-tamviagens.com.br

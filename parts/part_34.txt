@@ -1,3 +1,5 @@
+tesco.hu
+tesco.ie
 tesco.org
 tesco.sk
 tescocloud.com
@@ -52,5 +54,3 @@ farmersinsurance.com
 farmerslife.com
 foremost.com
 foremoststar.com
-klinc.com
-poweredbycovermore.com

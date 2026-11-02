@@ -1,3 +1,6 @@
+pubgesports.com
+a.exodus.io
+exodus.com
 exodus.io
 key.com
 key2businesscard.com
@@ -51,6 +54,3 @@ vineprotect.com
 worklytics.co
 skyhighsecurity.com
 trellix.com
-sprint.apps.dynatracelabs.com
-sprint.dynatracelabs.com
-airstar-finance.com

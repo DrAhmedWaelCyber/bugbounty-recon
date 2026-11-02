@@ -1,3 +1,6 @@
+*cedars-sinai.edu
+*cedars-sinai.org
+*csmc.edu
 *hhcareers.com
 *hhphysicians.org
 *huntingtonhospital.com
@@ -51,6 +54,3 @@ playstation.com
 playstation.net
 sonyentertainmentnetwork.com
 pubg.com
-pubgesports.com
-a.exodus.io
-exodus.com

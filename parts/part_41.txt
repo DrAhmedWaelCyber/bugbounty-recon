@@ -1,3 +1,6 @@
+norland.sg
+norlandcafm.co.uk
+norlandenergy.com
 norlandgreen.co.uk
 norlandmanagedservices.com
 norlandmanagedservices.ie
@@ -51,6 +54,3 @@ safeathomeohio.gov
 sos.state.oh.us
 vote.ohio.gov
 voteohio.gov
-*-vpn.8x8.com
-8x8.cloud
-8x8.co.uk

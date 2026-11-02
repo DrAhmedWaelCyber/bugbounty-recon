@@ -1,3 +1,5 @@
+eu-west-1.gui.latentzero.com
+eu.ibam.iongroup.com
 euroconverts.com
 euroconverts.net
 euroextract.com
@@ -52,5 +54,3 @@ hflawreport.com
 hflr.com
 hflrinsurance.com
 hflrpro.com
-hflrprofessional.com
-horizonaps.com

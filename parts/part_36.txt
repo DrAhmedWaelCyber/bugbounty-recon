@@ -1,3 +1,6 @@
+pontosmultiplus.com.br
+tam.com.br
+tamviagens.com.br
 appslatam.com
 lan.com
 lanchile.cl
@@ -51,6 +54,3 @@ dev.clover.com
 eu.clover.com
 la.clover.com
 a*.clover.com
-ups-mi.com
-ups-tms.com
-ups.com

@@ -1,3 +1,6 @@
+*-vpn.8x8.com
+8x8.cloud
+8x8.co.uk
 8x8.com
 8x8.engineering
 8x8.id
@@ -51,6 +54,3 @@ tiktokpublishers.com
 tiktokv.com
 aig.co.jp
 aig.com
-aig.ie
-finra.org
-apigateway.co

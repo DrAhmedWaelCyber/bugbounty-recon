@@ -1,7 +1,3 @@
-*elvetino.ch
-*sbbcargo.com
-*transsicura.ch
-cognitec-systems.de
 cognitec.com
 danalock.com
 danalock.dk
@@ -54,3 +50,7 @@ skagenfunds.it
 skagenfunds.ch
 skagenfunds.be
 skagenfunds.at
+skagenfunds.fr
+skagenfunds.de
+skagenfunds.ie
+skagenfunds.co.uk

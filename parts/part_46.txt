@@ -1,3 +1,6 @@
+sprint.apps.dynatracelabs.com
+sprint.dynatracelabs.com
+airstar-finance.com
 airstar.com
 airstarfinance.net
 aleenote.cn
@@ -51,6 +54,3 @@ theunioncard.com
 wikibuy.com
 reddit.com
 redditblog.com
-reddithelp.com
-redditinc.com
-redditmedia.com

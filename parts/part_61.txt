@@ -1,7 +1,3 @@
-rallyforestaurants.com
-weareone.world
-stag.tomorrowland.com
-stag.weareone.world
 tomorrowland.com
 trouw.nl
 truelayer.com
@@ -20,17 +16,19 @@ mir.uzleuven.be
 *idp*.uzleuven.be
 *stag*.uzleuven.be
 unibas.ch
+topperpay.com
+optimuscards.com
+uphold.com
 vtm.be
 vtmgo.be
 vlerick.com
+voi.com
+voiscooters.com
 deliciousbrains.com
-localwp.com
-nitropack.io
 studiopress.com
 wpengine.io
 wpesvc.net
 water-link.be
-mijnwater-link.be
 aww.be
 watsons.com.hk
 watsons.co.th
@@ -54,3 +52,5 @@ yacht.nl
 *omega*.yahoo.com
 zabka.pl
 pwn.intigriti.rocks
+intigriti.me
+cyberghostvpn.com

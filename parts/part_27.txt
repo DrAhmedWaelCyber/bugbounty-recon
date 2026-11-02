@@ -1,3 +1,5 @@
+vectra.ai
+bybit.com
 bybit.eu
 bybit.tr
 budgetair.com
@@ -52,5 +54,3 @@ aura-mena.com
 babelkwt.com
 bathandbodyworks.ae
 bathandbodyworks.com.bh
-bathandbodyworks.com.eg
-bathandbodyworks.com.kw

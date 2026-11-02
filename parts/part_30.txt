@@ -1,3 +1,5 @@
+osac.gov
+pepfar.gov
 preprodfan.gov
 rewardsforjustice.net
 securitytestfan.gov
@@ -52,5 +54,3 @@ busch-jaeger.at
 busch-jaeger.de
 busch-jaeger.nl
 busch-jaeger.nu
-ch.abb.com
-cirrus.abb.com

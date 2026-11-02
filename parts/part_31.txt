@@ -1,3 +1,5 @@
+ch.abb.com
+cirrus.abb.com
 cn.abb.com
 cylon.com
 de.abb.com
@@ -52,5 +54,3 @@ hellorory.com
 kit.ro.co
 modernfertility.com
 myplenity.com
-ro.co
-ropharmacy.com

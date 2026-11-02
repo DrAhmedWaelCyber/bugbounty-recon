@@ -1,3 +1,6 @@
+appmiral.com
+cm.com
+cmtelecom.com
 azcpggpc.ca
 canadapost-postescanada.ca
 infopost.ca
@@ -51,6 +54,3 @@ cloudways.com
 c1nacloud.com
 cokeonena.com
 conaservices.com
-deutschepost.de
-dhl
-dhl.com

@@ -1,7 +1,3 @@
-humo.be
-iciparisxl.lu
-iciparisxl.nl
-iciparisxl.be
 pourvous.nl
 gamma.nl
 gamma.be
@@ -54,3 +50,7 @@ marionnaud.sk
 mas.mobilevikings.be
 mobilevikings.be
 prd-pub.mobilevikings.be
+prd.mobilevikings.be
+acc-pub.mobilevikings.be
+acc.mobilevikings.be
+dev-pub.mobilevikings.be

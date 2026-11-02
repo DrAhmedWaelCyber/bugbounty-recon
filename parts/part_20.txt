@@ -1,3 +1,5 @@
+kb.barracudafx.com
+kongsbergasp.iongroup.com
 kyc6.com
 kyribacash.com
 kyribanow.com
@@ -52,5 +54,3 @@ mmlocal.com
 molsonit2.iongroup.com
 molsonit2net.iongroup.com
 molsontestit2net.iongroup.com
-mondi.cf.iongroup.com
-mondidr.cf.iongroup.com

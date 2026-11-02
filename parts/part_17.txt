@@ -1,3 +1,5 @@
+dashfinancial.info
+dashfinancial.me
 dashfinancial.mobi
 dashfinancial.org
 dashfinancial.us
@@ -52,5 +54,3 @@ ergit2net.wallstreetsystems.com
 esndemo.com
 etreasuryweb.com
 etreasuryweb.net
-eu-west-1.gui.latentzero.com
-eu.ibam.iongroup.com
