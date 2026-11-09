@@ -1,3 +1,5 @@
+operafootball.com
+feednews.com
 dailyadvent.com
 apexnews.com
 apexscores.io
@@ -51,6 +53,3 @@ statuspage.io
 uscc.net
 uscc.com
 uscellular.com
-assurancewireless.com
-tesla.cn
-tesla.services
