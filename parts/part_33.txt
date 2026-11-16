@@ -1,5 +1,4 @@
-arc.io
-hilton.com
+hilton.com.cn
 hilton.io
 hiltonbusinessonline.com
 hiltonlocalbiz.com
@@ -53,3 +52,4 @@ vodafone-ip.de
 vodafone.al
 vodafone.co.uk
 vodafone.com
+vodafone.com.tr

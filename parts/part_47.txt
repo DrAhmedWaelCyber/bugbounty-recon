@@ -1,7 +1,3 @@
-aleenote.cn
-aleenote.com
-baoliyun.com
-duokan.com
 hongyuanib.com
 mi.cn
 mi.com
@@ -53,3 +49,7 @@ reddithelp.com
 redditinc.com
 redditmedia.com
 snooguts.net
+spiketrap.io
+merck.com
+msd.com
+earlywarning.com

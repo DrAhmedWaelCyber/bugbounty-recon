@@ -1,4 +1,3 @@
-8x8cloud.net
 8x8e2e.com
 8x8hosts.internal
 8x8hosts.pilot
@@ -53,3 +52,4 @@ yesware.com
 mendix.com
 timeseries.com
 timeseries.nl
+amazon.ae

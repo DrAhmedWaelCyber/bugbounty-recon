@@ -1,4 +1,3 @@
-vodafone.com.tr
 vodafone.cz
 vodafone.de
 vodafone.es
@@ -53,3 +52,4 @@ moonpay.com
 moonpaycloud.com
 swaps.xyz
 kasten.io
+securiti.ai

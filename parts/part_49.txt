@@ -1,7 +1,3 @@
-expediagroup.com
-expediapartnercentral.com
-expediapartnersolutions.com
-fewo-direkt.de
 flights.com
 homeaway.com
 hotels.com
@@ -53,3 +49,7 @@ mgs.marriott.com
 *uat.marriott.com
 dcfgateway*.marriott.com
 gateway*.marriott.com
+*-api-*.acronis.com
+5nine.com
+acronis.com
+acronis.work

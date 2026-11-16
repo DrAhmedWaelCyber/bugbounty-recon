@@ -1,6 +1,3 @@
-lyst.com
-lystit.com
-kiwi.com
 skypicker.com
 enjinusercontent.com
 berush.com
@@ -53,3 +50,6 @@ grab-sure.com
 grab.co
 grab.com
 grabpay.com
+grabtaxi.com
+myteksi.com
+myteksi.net

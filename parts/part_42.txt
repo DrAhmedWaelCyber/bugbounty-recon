@@ -1,4 +1,3 @@
-norlandprojects.co.uk
 pkfc.com
 romonet.com
 sequentra.com
@@ -53,3 +52,4 @@ voteohio.gov
 8x8.studio
 8x8.uk
 8x8.vc
+8x8cloud.net

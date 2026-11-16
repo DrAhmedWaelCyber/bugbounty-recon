@@ -1,4 +1,3 @@
-emoneyadvisor.com
 paystack.com
 paystackintegrations.com
 axisvalue.com
@@ -53,3 +52,4 @@ norlandmanagedservices.sg
 norlandms.co.uk
 norlandms.com
 norlandms.ie
+norlandprojects.co.uk

@@ -1,4 +1,3 @@
-amazon.ae
 amazon.ca
 amazon.cl
 amazon.cn
@@ -53,3 +52,4 @@ www.amazon.*
 *hhphysicians.org
 *huntingtonhospital.com
 *huntingtonhospital.net
+*huntingtonhospital.org

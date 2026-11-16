@@ -1,6 +1,3 @@
-gs-mosaic.qa.gs.com
-gs.com
-gs.de
 gsam.com
 gspublishing.com
 gsselect.com
@@ -53,3 +50,6 @@ rbx.com
 roblox.com
 cp.dyson.com
 lyst.co
+lyst.com
+lystit.com
+kiwi.com

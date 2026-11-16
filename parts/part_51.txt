@@ -1,11 +1,8 @@
-skybettingandgaming.design
-skybettingandgaming.info
-skybingo.com
-skycasino.com
 skygamingcontent.com
 skypoker.com
 skyvegas.com
 sportinglife.com
+bitmex.com
 adaptive-shield.com
 bionic.ai
 crowdstrike.com
@@ -53,3 +50,6 @@ goldman.com
 goldmanpfm.com
 goldmansachs.com
 gs-mosaic.gs.com
+gs-mosaic.qa.gs.com
+gs.com
+gs.de

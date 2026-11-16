@@ -1,4 +1,3 @@
-zurich.com.cn
 zurich.com.hk
 zurich.com.my
 zurich.com.sg
@@ -53,3 +52,4 @@ csconnect.org
 hhc247.org
 hmh247.org
 khealth-test.com
+mgbcareconnect.org

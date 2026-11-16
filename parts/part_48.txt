@@ -1,7 +1,3 @@
-spiketrap.io
-merck.com
-msd.com
-earlywarning.com
 zelle.com
 zellepay.com
 developer*.earlywarning.com
@@ -53,3 +49,7 @@ cruiseshipcenters.com
 ean.com
 ebookers.com
 expedia.com
+expediagroup.com
+expediapartnercentral.com
+expediapartnersolutions.com
+fewo-direkt.de
