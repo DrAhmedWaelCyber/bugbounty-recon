@@ -1,14 +1,3 @@
-watsons.com.my
-watsons.co.id
-watsons.vn
-pns.hk
-parknshop.com
-fortress.com.hk
-watsons.com.tr
-drogas.lt
-drogas.lv
-moneyback.com.hk
-wartsila.com
 yacht.nl
 *ensemble*.yahoo.com
 *omega*.yahoo.com
@@ -42,8 +31,6 @@ mitt.vimla.se
 api.vimla.se
 foretagsportalen.telenor.se
 mittforetag.telenor.se
-play.ownit.se
-stream.telenor.se
 vidaxl.org
 vidaxl.io
 vidaxl.net

@@ -1,7 +1,3 @@
-assurancewireless.com
-tesla.cn
-tesla.services
-tesla.com
 teslamotors.com
 solarcity.com
 teslainsuranceservices.com
@@ -53,3 +49,10 @@ phonepe.com
 discover.com
 discoverfinancial.com
 cds-snc.ca
+digital.canada.ca
+notification.canada.ca
+numerique.canada.ca
+bose.io
+bose.xx
+roke.co.uk
+anduril.dev
