@@ -1,13 +1,3 @@
-gantner.com
-gantner.cloud
-gantnerindia.com
-guidemylock.dk
-my-clay.com
-mylock.dk
-poly-control.com
-poly-control.dk
-poly-lock.dk
-polycontrol.dk
 recreatex.be
 salto-orion.app
 saltoapis.com
@@ -56,3 +46,13 @@ storebrand.dk
 storebrand.se
 storebrand.com
 storebrand.no
+kron.no
+spp.se
+kniftrygghet.no
+superdrug.com
+savers.co.uk
+tekioncloud.co.uk
+tekionkloud.xyz
+tekionsupport.xyz
+tekionblr.xyz
+tekion.com

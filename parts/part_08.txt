@@ -1,13 +1,3 @@
-schwarzkopf-henkel.jp
-schwarzkopf.*
-schwarzkopf.de
-schwarzkopfclub.com.cn
-schwarzkopfpalette.*
-sealforlife.com
-sexyhair.com
-shiseido-professional.com
-shiseidoprofessionaledu.co.kr
-silan.*
 sista-selladores.com
 smartshelf.henkel.cn
 snuggle.ca
@@ -56,3 +46,13 @@ say.rocks
 saytechnologies.com
 ba.com
 britishairways.com
+ascio.com
+enom.com
+exacthosting.com
+hover.com
+opensrs.com
+simplybits.com
+ting.com
+tingmobile.com
+tucowsdomains.com
+wavelo.com

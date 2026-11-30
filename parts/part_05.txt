@@ -1,12 +1,3 @@
-andurildev.au
-andurildev.com
-cognition.ai
-cognition.com
-devin.ai
-windsurf.com
-luminor.ee
-luminor.lt
-luminor.lv
 luminorgroup.com
 sip.*.twilio.com
 static*.twilio.com
@@ -56,3 +47,12 @@ henkel-adhesives.cn
 henkel-adhesives.com
 henkel-cashback.de
 henkel-consumer-brands.cn
+henkel-loctite.bg
+henkel-reiniger.de
+henkel-researchers-world.cn
+henkel-researchers-world.kr
+henkel.cn
+henkel.com
+henkeldx.com
+henkeleconomato.es
+henkelgroup.cloud

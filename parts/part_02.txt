@@ -14,16 +14,6 @@ klaviyomsv.com
 klaviyo-dev.com
 clovesoftware.com
 clovesoftware-dev.com
-genoapay.co.nz
-genoapay.com
-latitudefinancial.co.nz
-latitudefinancial.com
-latitudefinancial.com.au
-latitudepay.com.au
-latitudepay.com
-dev.*.lfscnp.com
-sandbox.*.lfscnp.com
--np.*.lfscnp.com
 linktree-extensions.com
 plannthat.com
 lululemon.com
@@ -42,6 +32,7 @@ nmfn.com
 prod-*.nubank.com.br
 prod-*.nu.com.mx
 prod-*.nu.com.co
+*nubank.world
 octopus.com
 openai.org
 openai.com
@@ -56,3 +47,12 @@ operanewsapp.com
 yoyogames.com
 apex-football.com
 operafootball.com
+feednews.com
+dailyadvent.com
+apexnews.com
+apexscores.io
+opr.news
+osite99.com
+savi.xyz
+rtbscale.com
+adx.opera.com

@@ -1,12 +1,3 @@
-loctite.jp
-loctite55.be
-loctite55.ch
-loctite55.ee
-loctite55.it
-loctite55.nl
-loctiteam.com
-loctiteproducts.com
-loctitepulse.henkelgroup.cloud
 loctitesolutions.nl
 loctitesuperbond.ro
 loctitesupercola3.com
@@ -28,7 +19,6 @@ nomasclavos.cl
 notyourmothers.com
 nymbrands.com
 nymhair.co.uk
-opx.tc
 osiatlowes.com
 pattex.*
 pattex.com.cn
@@ -56,3 +46,13 @@ resistol.com.mx
 rubson.com
 salonory.com
 sawope.com
+schwarzkopf-henkel.jp
+schwarzkopf.*
+schwarzkopf.de
+schwarzkopfclub.com.cn
+schwarzkopfpalette.*
+sealforlife.com
+sexyhair.com
+shiseido-professional.com
+shiseidoprofessionaledu.co.kr
+silan.*

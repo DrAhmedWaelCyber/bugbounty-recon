@@ -1,13 +1,3 @@
-openlinkservices.com
-openlinktech.com
-openrisk.com
-opentreasury.com
-pagegroup.cf.iongroup.com
-parinsight.com
-parr-global.com
-parrglobal.com
-patsystems.com
-pce-analytics-sg.seleritycorp.com
 pce-sg.seleritycorp.com
 peinsight.com
 pelawreport.com
@@ -56,3 +46,13 @@ seaboard.cl.iongroup.com
 seaboardasp.iongroup.com
 seaboardaspdr.iongroup.com
 seaboarddr.cl.iongroup.com
+seaboarddrit2net.iongroup.com
+seaboardit2net.iongroup.com
+seaboardtestit2net.iongroup.com
+seamergers.net
+secure.seleritycorp.com
+sefview.com
+selerityfinancial.com
+selerityinc.com
+seleritysync.com
+selkirkfinancial.com

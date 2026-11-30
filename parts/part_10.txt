@@ -1,13 +1,3 @@
-qinetiq.com
-qinetiq.com.au
-us.qinetiq.com
-vfc-int.com
-vfc.com
-babyruth.com
-butterfinger.com
-crunchbar.com
-duplo.de
-eatnatural.com
 estathe.it
 famousamos.com
 fanniemay.com
@@ -56,3 +46,13 @@ amap.com
 cainiao.com
 damai.cn
 dingtalk.com
+ele.me
+fliggy.com
+shuqi.com
+shuqireader.com
+sm.cn
+taobao.com
+tmall.com
+tudou.com
+uc.cn
+ucweb.com

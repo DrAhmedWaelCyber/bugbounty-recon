@@ -1,13 +1,3 @@
-moresmileswitheverybite.com
-mountaindew.com
-munchiessnacks.com
-musclemilk.com
-mypepsico.com
-natuchipsusa.com
-neareast.com
-offtheeatenpathsnacks.com
-pantryshop.com
-pbsg.com
 pearlmillingcompany.com
 pepsi.com
 pepsi.pl
@@ -56,3 +46,13 @@ juniper.net
 *hpqcorp.*
 *nimblestorage.*
 *plexxi.*
+*simplivity.*
+*axissecurity.com*
+*pachyderm.com*
+*silver-peak.com*
+*zerto.com*
+itau
+itau.co
+itau.com.br
+itau.com.pa
+userede.com.br

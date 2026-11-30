@@ -1,13 +1,3 @@
-ele.me
-fliggy.com
-shuqi.com
-shuqireader.com
-sm.cn
-taobao.com
-tmall.com
-tudou.com
-uc.cn
-ucweb.com
 youku.com
 www.lazada.*sixcountry
 2go.com
@@ -56,3 +46,13 @@ lifewtr.com
 liptonicedtea.com
 looza.be
 missvickies.com
+moresmileswitheverybite.com
+mountaindew.com
+munchiessnacks.com
+musclemilk.com
+mypepsico.com
+natuchipsusa.com
+neareast.com
+offtheeatenpathsnacks.com
+pantryshop.com
+pbsg.com
