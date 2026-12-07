@@ -1,3 +1,8 @@
+taobao.com
+tmall.com
+tudou.com
+uc.cn
+ucweb.com
 youku.com
 www.lazada.*sixcountry
 2go.com
@@ -51,8 +56,3 @@ mountaindew.com
 munchiessnacks.com
 musclemilk.com
 mypepsico.com
-natuchipsusa.com
-neareast.com
-offtheeatenpathsnacks.com
-pantryshop.com
-pbsg.com

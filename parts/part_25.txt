@@ -1,3 +1,12 @@
+svc.singlestore.com
+corebridgefinancial.com
+valic.com
+bancointer.com.br
+bmggranito.com.br
+duogourmet.com.br
+enviouchegou.com
+granito.xyz
+granitopagamentos.com.br
 granitopdv.com.br
 granitosistemas.com.br
 inter.co
@@ -47,12 +56,3 @@ transunioncibil.com
 transuniondecisioncentre.co.in
 transunionsolutions.co.in
 truoptik.com
-tui.transunion.com
-zipcode.com.br
-aeromexico.com
-amlab7.com
-www.aeromexico.com*
-vectra-svc.ai
-vectra.ai
-bybit.com
-bybit.eu

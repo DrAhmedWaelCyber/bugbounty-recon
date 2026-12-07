@@ -1,3 +1,12 @@
+rewardsforjustice.net
+securitytestfan.gov
+state.gov
+supportfan.gov
+usconsulate.gov
+usdoscloud.gov
+usembassy.gov
+usmission.gov
+ustraveldocs.com
 usvisascheduling.com
 usvisaappt.com
 vercel.com
@@ -11,6 +20,7 @@ mailchimp.com
 mint.com
 quickbooks.com
 turbotax.com
+*53.com
 indrive.com
 indriver.com
 indriverapp.com
@@ -46,13 +56,3 @@ cirrus.abb.com
 cn.abb.com
 cylon.com
 de.abb.com
-evcharging.abb.com
-fi.abb.com
-gb.abb.com
-in.abb.com
-it.abb.com
-motion.abb.com
-motors.abb.com
-motors.abb.com.cn
-pdc.abb.com
-pl.abb.com

@@ -1,3 +1,12 @@
+tui.transunion.com
+zipcode.com.br
+aeromexico.com
+amlab7.com
+www.aeromexico.com*
+vectra-svc.ai
+vectra.ai
+bybit.com
+bybit.eu
 bybit.tr
 budgetair.com
 cheaptickets.nl
@@ -47,12 +56,3 @@ americaneagle.com.qa
 americaneagle.com.sa
 amitinoura.com
 aura-mena-uat.alshaya.com
-aura-mena.com
-babelkwt.com
-bathandbodyworks.ae
-bathandbodyworks.com.bh
-bathandbodyworks.com.eg
-bathandbodyworks.com.kw
-bathandbodyworks.com.qa
-bathandbodyworks.com.sa
-bathandbodyworks.com.tr

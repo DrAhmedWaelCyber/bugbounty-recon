@@ -1,3 +1,9 @@
+safety-drones.be
+safety-drones.com
+safetydrones.be
+sigfox.nl
+towereye.be
+towereye.eu
 wifilab.be
 wflb.be
 wifinmbssncb.be
@@ -50,9 +56,3 @@ weclapp.com
 sos-*.exo.io
 sks-*.exo.io
 internal.exoscale.ch
-www.fing.com*
-wpm-payment.co.uk
-wpm-payment.com
-wpm-pay.co.uk
-wpm-pay.com
-wpm-education.co.uk

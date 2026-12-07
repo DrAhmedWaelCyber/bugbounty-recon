@@ -1,3 +1,9 @@
+www.fing.com*
+wpm-payment.co.uk
+wpm-payment.com
+wpm-pay.co.uk
+wpm-pay.com
+wpm-education.co.uk
 wpm-education.com
 studylink.com.au
 studylink.com
@@ -27,14 +33,6 @@ flywire.tech
 flywire.com
 gulp.ch
 gulp.de
-data.api.platform.here.com
-metrics.platform.here.com
-platform.here.com
-router.hereapi.com
-subp-router.hereapi.com
-hereapi.com
-scbe.api.here.com
-here.com
 hln.be
 parool.nl
 houseofhr.com
@@ -56,3 +54,5 @@ werkenbijgamma.be
 werkenbijkarwei.nl
 karweioutletstore.nl
 latchapp.com
+kiwa.com
+kiwaimpact.com

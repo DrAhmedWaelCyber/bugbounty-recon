@@ -1,3 +1,9 @@
+bpost.be
+bpost.cloud
+landmarkglobal-group.com
+stbpost.be
+buhlergroup.com
+pk-buhler.ch
 buhler-datascience.ch
 buhlercloud.com
 buhlergroup.ai
@@ -50,9 +56,3 @@ ncentric.com
 ptxbac.be
 ps-radiocom.be
 ps-radiocom.com
-safety-drones.be
-safety-drones.com
-safetydrones.be
-sigfox.nl
-towereye.be
-towereye.eu

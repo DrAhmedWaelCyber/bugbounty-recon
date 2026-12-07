@@ -1,3 +1,8 @@
+covenantreviews.com
+covenantxtract.com
+creditflux.com
+creditrubric.com
+crubricapi.net
 cs.barracudafx.com
 cslawreport.com
 cvsasp.wallstreetsystems.com
@@ -51,8 +56,3 @@ deutscheunquote.com
 devroasp.iongroup.com
 diagnostics.iontrading.com
 disambiguation-data-service.seleritycorp.com
-dmgt.it2net.iongroup.com
-dmgtasp.iongroup.com
-docugest.it
-dometic.cl.iongroup.com
-download.seleritycorp.com
