@@ -1,6 +1,3 @@
-wallstreetsystems.jp
-wallstreetsystems.net.cn
-wallstreetsystems.org.cn
 wallstreetsystems.tv
 wallstreetsystems.tw
 wallstreetsystems.us
@@ -56,3 +53,6 @@ tomtom.com
 tomtomgroup.com
 fdbox.net
 cloud.singlestore.com
+svc.singlestore.com
+corebridgefinancial.com
+valic.com

@@ -1,6 +1,3 @@
-mcd.cf.iongroup.com
-mergemarket.com
-mergermarket.com
 mergermarketgroup.com
 mergermarkets.com
 mergerscan.com
@@ -56,3 +53,6 @@ openlinktech.com
 openrisk.com
 opentreasury.com
 pagegroup.cf.iongroup.com
+parinsight.com
+parr-global.com
+parrglobal.com

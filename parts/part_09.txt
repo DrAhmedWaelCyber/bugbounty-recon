@@ -1,3 +1,6 @@
+exacthosting.com
+hover.com
+opensrs.com
 simplybits.com
 ting.com
 tingmobile.com
@@ -53,6 +56,3 @@ qinetiq.cloud
 qinetiq.co.uk
 qinetiq.com
 qinetiq.com.au
-us.qinetiq.com
-vfc-int.com
-vfc.com

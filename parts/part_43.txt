@@ -1,5 +1,3 @@
-snapfish.com
-romwe.com
 shein.com
 sheingsp.com
 mbna.ca
@@ -48,11 +46,13 @@ xupsupport.com
 reuters.com
 thomsonreuters.com
 momoafrica.tech
-gocardless-cicd.io
-gocardless-lab.io
-gocardless.dev
-gocardless.io
-gocardless-banking.io
 abr.com.au
 boavistascpc.com.br
 boavistaservicos.com.br
+bvsnet.com.br
+certificadoboavista.com.br
+circuloapps.com
+circuloapps.mx
+circulodecredito.com.mx
+circulodeinnovacion.com
+circulodeinnovacion.com.mx

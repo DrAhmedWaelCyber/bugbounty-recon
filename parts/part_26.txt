@@ -1,6 +1,3 @@
-tui.transunion.com
-zipcode.com.br
-aeromexico.com
 amlab7.com
 www.aeromexico.com*
 vectra-svc.ai
@@ -56,3 +53,6 @@ americaneagle.com.qa
 americaneagle.com.sa
 amitinoura.com
 aura-mena-uat.alshaya.com
+aura-mena.com
+babelkwt.com
+bathandbodyworks.ae

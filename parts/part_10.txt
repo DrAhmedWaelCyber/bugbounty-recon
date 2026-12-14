@@ -1,3 +1,6 @@
+us.qinetiq.com
+vfc-int.com
+vfc.com
 babyruth.com
 butterfinger.com
 crunchbar.com
@@ -28,7 +31,6 @@ tictac.com
 yogurette.de
 rwbaird.com
 buildstaging.com
-hex.tech
 hubspotemail.net
 hubspotpagebuilder.com
 hubspotpagebuilder.eu
@@ -54,5 +56,3 @@ dingtalk.com
 ele.me
 fliggy.com
 shuqi.com
-shuqireader.com
-sm.cn

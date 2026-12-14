@@ -1,5 +1,3 @@
-zurich.at
-zurich.co.ae
 zurich.co.id
 zurich.co.jp
 zurich.co.uk
@@ -56,3 +54,5 @@ lanchile.cl
 lanchile.com
 latam.com
 latamairlines.com
+latampass.cl
+latampass.com

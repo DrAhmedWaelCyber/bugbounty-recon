@@ -1,5 +1,3 @@
-royalcanin.com.ar
-royalcanin.com.au
 royalcanin.com.br
 royalcanin.com.cn
 royalcanin.com.my
@@ -56,3 +54,5 @@ emoneyadvisor.com
 paystack.com
 paystackintegrations.com
 axisvalue.com
+bovis.es
+cbre-ea.com

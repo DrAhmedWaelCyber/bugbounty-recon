@@ -1,5 +1,3 @@
-tescoplc.com
-planet-labs.com
 planet.com
 sentinel-hub.cc
 sentinel-hub.com
@@ -56,3 +54,5 @@ sabadellproteccion.com
 travelguard.com
 travelguard.zurichna.com
 zurich-connect.at
+zurich.at
+zurich.co.ae

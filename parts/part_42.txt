@@ -1,5 +1,3 @@
-amazon.com.ng
-amazon.com.tr
 amazon.de
 amazon.eg
 amazon.es
@@ -56,3 +54,5 @@ photoccino.com
 sbs.shutterfly.com
 sf-cdn.com
 shutterfly.com
+snapfish.com
+romwe.com

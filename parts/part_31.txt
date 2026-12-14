@@ -1,5 +1,3 @@
-*unitisolutions.com
-mongodb.com
 *ripio.com
 *ripiotrade.co
 deribit.com
@@ -56,3 +54,5 @@ unitymedia.de
 upc.cz
 upc.hu
 vantagetowers.com
+vcol.co.uk
+vfpt.pt

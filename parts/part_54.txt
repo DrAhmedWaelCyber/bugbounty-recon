@@ -1,3 +1,4 @@
+ps-radiocom.com
 safety-drones.be
 safety-drones.com
 safetydrones.be
@@ -55,4 +56,3 @@ horeko.com
 weclapp.com
 sos-*.exo.io
 sks-*.exo.io
-internal.exoscale.ch

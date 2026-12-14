@@ -1,5 +1,3 @@
-rewardsforjustice.net
-securitytestfan.gov
 state.gov
 supportfan.gov
 usconsulate.gov
@@ -56,3 +54,5 @@ cirrus.abb.com
 cn.abb.com
 cylon.com
 de.abb.com
+evcharging.abb.com
+fi.abb.com

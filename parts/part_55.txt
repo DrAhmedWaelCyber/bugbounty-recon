@@ -1,3 +1,4 @@
+internal.exoscale.ch
 www.fing.com*
 wpm-payment.co.uk
 wpm-payment.com
@@ -31,8 +32,14 @@ peertransfer.com
 myonplanu.com
 flywire.tech
 flywire.com
-gulp.ch
-gulp.de
+data.api.platform.here.com
+metrics.platform.here.com
+platform.here.com
+router.hereapi.com
+subp-router.hereapi.com
+hereapi.com
+scbe.api.here.com
+here.com
 hln.be
 parool.nl
 houseofhr.com
@@ -49,10 +56,3 @@ intergamma.nl
 restintergamma.nl
 intergamma-test.nl
 *werkenbij.intergamma.nl
-werkenbijgamma.nl
-werkenbijgamma.be
-werkenbijkarwei.nl
-karweioutletstore.nl
-latchapp.com
-kiwa.com
-kiwaimpact.com

@@ -1,5 +1,3 @@
-latampass.cl
-latampass.com
 atlantichealthvirtualcare.org
 csconnect.org
 hhc247.org
@@ -56,3 +54,5 @@ caesarsgames.com
 gop3.nl
 governorofpoker.com
 houseoffun.com
+monopoly-poker.com
+playticorp.com

@@ -1,8 +1,5 @@
-itau
-itau.co
-itau.com.br
-itau.com.pa
-userede.com.br
+*silver-peak.com*
+*zerto.com*
 database.dev
 aurinkomatkat.fi
 cloud.finnair.com
@@ -56,3 +53,6 @@ asahi.cl.iongroup.com
 asahiasp.iongroup.com
 asianconverts.com
 asianfn.com
+aspectdsc.com
+avcj-lp.com
+avcj.com

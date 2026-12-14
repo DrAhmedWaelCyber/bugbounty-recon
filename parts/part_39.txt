@@ -1,5 +1,3 @@
-bovis.es
-cbre-ea.com
 cbre-heery.com
 cbre.*
 cbreacquisitionholdings.com
@@ -56,3 +54,5 @@ sequentra.com
 siteready.com
 sitereadyllc.com
 spacespot.com
+telfordhomes.london
+thinkesi.com

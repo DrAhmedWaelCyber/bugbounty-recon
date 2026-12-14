@@ -1,4 +1,3 @@
-flipkey.com
 niumba.com
 housetrip.com
 bokundemo.com
@@ -56,3 +55,4 @@ windsurf.com
 luminor.ee
 luminor.lt
 luminor.lv
+luminorgroup.com

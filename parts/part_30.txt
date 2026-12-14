@@ -1,5 +1,3 @@
-evcharging.abb.com
-fi.abb.com
 gb.abb.com
 in.abb.com
 it.abb.com
@@ -56,3 +54,5 @@ windstream.net
 *broadviewnet.com
 *uniti.com
 *unitibenefits.com
+*unitisolutions.com
+mongodb.com

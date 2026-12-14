@@ -1,5 +1,3 @@
-vcol.co.uk
-vfpt.pt
 vm.co.mz
 vnd.it
 voda.it
@@ -56,3 +54,5 @@ tesco.ie
 tesco.org
 tesco.sk
 tescocloud.com
+tescoplc.com
+planet-labs.com

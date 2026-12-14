@@ -1,4 +1,3 @@
-twimg.com
 twitter.com
 vine.co
 x.ai
@@ -15,6 +14,9 @@ quip.com
 hackerone-ext-content.com
 hackerone-user-content.com
 ad.nl
+allegro.cz.allegrosandbox.pl
+allegro.pl.allegrosandbox.pl
+allegro.sk.allegrosandbox.pl
 reserveamerica.com
 aspirafocus.com
 attentia.be
@@ -43,7 +45,6 @@ techbook.de
 travelbook.de
 wissen-sie-mehr.de
 axelspringer.com
-bmc.nl
 borgwarner.com
 turbodriven.com
 sevcon.com
@@ -55,4 +56,3 @@ borgwarnerbenefits.com
 borgwarner.it
 borgwarner.dev
 cascadiamotion.com
-acbpost.be

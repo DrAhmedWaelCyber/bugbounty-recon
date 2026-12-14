@@ -1,4 +1,3 @@
-luminorgroup.com
 sip.*.twilio.com
 static*.twilio.com
 mufg.jp
@@ -56,3 +55,4 @@ henkel.com
 henkeldx.com
 henkeleconomato.es
 henkelgroup.cloud
+henkelgroup.net

@@ -1,9 +1,11 @@
+silan.*
 sista-selladores.com
 smartshelf.henkel.cn
 snuggle.ca
 snuggle.com
 somat.*
 sonderhoff.com
+stahl.com
 stmntgrooming.*
 stmntgrooming.de
 stopaq.*
@@ -36,6 +38,7 @@ velunkkezdodik.hu
 verdia.com
 vernel.com
 wechat-henkel-adhesives.cn
+weilburgergraphics.com
 wippexpress.es
 zotos.com
 zotosprofessional.com
@@ -53,6 +56,3 @@ rgbk.com
 sabal.com
 ascio.com
 enom.com
-exacthosting.com
-hover.com
-opensrs.com

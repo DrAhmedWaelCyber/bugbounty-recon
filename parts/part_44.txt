@@ -1,9 +1,7 @@
-bvsnet.com.br
-certificadoboavista.com.br
 creditapps.com.au
 decisionpoint3.com
+digitalriskreduction.com
 equifax.cr
-fraudday.com
 idwatchdog.com
 konduto.blog
 konduto.com
@@ -11,6 +9,8 @@ mercury.com.au
 ntcusa.com
 redeverdeamarela.com.br
 scpcnet.com.br
+solicita-tu-credito.com
+solicituddigital.com
 vedaadvantage.com
 vedaadvantage.com.au
 vedaadvantage.com.nz
